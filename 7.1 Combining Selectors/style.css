@@ -1,25 +1,36 @@
-/* Group */
-h1,
-h2 {
-  color: blueviolet;
+
+/* Background color */
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
 }
 
-/* Child */
-.box > p {
-  color: firebrick;
-}
-
-/* Descendent */
-.box li {
+/* Main heading */
+h1 {
   color: blue;
 }
 
-/* Chained */
-li.done {
+/* Sub heading */
+h2 {
+  color: red;
+}
+
+/* Paragraph inside box */
+.box p {
   color: green;
 }
 
-/* Multiple Combiners */
-ul p.done {
-  font-size: 0.5rem;
+/* List items inside list */
+.list li {
+  color: purple;
+}
+
+/* Elements with done class */
+.done {
+  text-decoration: line-through;
+}
+
+/* Direct paragraph inside body */
+body > p {
+  color: brown;
 }
