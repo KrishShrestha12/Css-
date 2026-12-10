@@ -21,6 +21,34 @@
   text-align: center;
 }
 
+
+.car {
+  display: inline-block;
+  width: 250px;
+  background-color: #333333;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 15px;
+  vertical-align: top;
+}
+
+.car p {
+  margin: 10px 0;
+}
+
+.car h2 {
+  color: gold;
+}
+
+.car .dodge,
+.car .valkyrie,
+.car .mclarem {
+  width: 220px;
+  height: 220px;
+  margin: auto;
+  border-radius: 10px;
+}
+
     .dodge {
       display: inline-block;
       width: 200px;
@@ -28,6 +56,7 @@
       background-image: url("dodge.jpg");
       background-size: cover;
       background-position: center;
+      margin-right: 20px;
     }
 
     .valkyrie {
@@ -37,6 +66,7 @@
       background-image: url("ASTON MARTIN VALKYRIE.jpg");
       background-size: cover;
       background-position: center;
+      margin-right: 20px;
     }
 
     .mclarem{
@@ -46,6 +76,7 @@
       background-image: url("mclarem.jpg");
       background-size: cover;
       background-position: center;
+      margin-right: 20px;
     }
   </style>
 </head>
@@ -56,9 +87,24 @@
     
 
   <h1>Luxury Cars Showcase</h1>
-  <p class="dodge">Dodge  </p>
-  <p class="valkyrie">Valkyrie </p>
-  <p class="mclarem">Mclarem</p>
+  <div class="car">
+  <p class="dodge"></p>
+  <h2>Dodge</h2>
+  <p>Powerful American muscle car with an aggressive design.</p>
+</div>
+
+<div class="car">
+  <p class="valkyrie"></p>
+  <h2>Aston Martin Valkyrie</h2>
+  <p>A beautiful hypercar with incredible speed and performance.</p>
+</div>
+
+<div class="car">
+  <p class="mclarem"></p>
+  <h2>McLaren</h2>
+  <p>A British supercar known for its speed and advanced engineering.</p>
+</div>
+
 </body>
 
 </html>
