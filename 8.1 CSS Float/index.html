@@ -1,29 +1,145 @@
 
 <!DOCTYPE html>
-<html>
-<head>
-  <title>CSS Float Practice</title>
+<html lang="en">
 
-  <style>
-    .box {
-      height: 150px;
-      width: 150px;
-      background: ;
-      float: left;
-    }
-  </style>
+<head>
+    <meta charset="UTF-8">
+    <title>Dodge Garage</title>
+
+    <style>
+
+        /* GENERAL STYLING */
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: #171717;
+            color: red;
+            padding: 10px;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: grey ;
+            color: gold;
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* CAR SECTION */
+
+        .car-section {
+            background-color: white;
+            margin: 30px;
+            padding: 25px;
+            overflow: auto;
+        }
+
+        /* FIRST CAR IMAGE */
+
+        .car-left {
+            width: 350px;
+            float: left;
+            margin-right: 25px;
+            margin-bottom: 15px;
+        }
+
+        /* SECOND CAR IMAGE */
+
+        .car-right {
+            width: 350px;
+            float: right;
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
 </head>
 
 <body>
 
-  <div class="box"></div>
+    <nav>
+        <h2>DODGE GARAGE</h2>
+    </nav>
 
-  <p>
-    Lorem ipsum dolor sit amet, consectetur
-    adipiscing elit. This is my first CSS float
-    practice. I am learning how elements move
-    and how text wraps around floated elements.
-  </p>
+    <header>
+        <h1>WELCOME TO DODGE GARAGE</h1>
+        <p>Discover the Power of American Muscle Cars</p>
+    </header>
+
+    <section class="car-section">
+
+        <h2>Dodge Challenger</h2>
+
+        <img
+        src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800"
+        class="car-left">
+
+        <p>
+            The Dodge Challenger is one of the most iconic
+            American muscle cars.
+
+            It is famous for its aggressive design,
+            powerful performance and incredible road presence.
+
+            The Challenger combines classic muscle car
+            styling with modern technology.
+
+            Its bold appearance and powerful performance
+            make it a favourite among car enthusiasts.
+
+            Whether driving through the city or cruising
+            on the highway, the Challenger delivers
+            an unforgettable driving experience.
+        </p>
+
+    </section>
+
+    <!-- SECOND CAR -->
+
+    <section class="car-section">
+
+        <h2>Dodge Charger</h2>
+
+        <img
+        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800"
+        class="car-right">
+
+        <p>
+            The Dodge Charger is known for its sporty
+            design and powerful performance.
+
+            It combines comfort, technology and
+            muscle car styling.
+
+            The Charger is designed for people who
+            love speed, power and an aggressive appearance.
+
+            Its bold exterior and impressive road
+            presence make it a popular performance car.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Dodge Garage | All Rights Reserved</p>
+    </footer>
 
 </body>
 </html>
