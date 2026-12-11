@@ -8,63 +8,98 @@
 
     <style>
 
+        
 
         body {
             margin: 0;
-            font-family: times new roman, sans-serif;
+            font-family: "Times New Roman", serif;
             background-color: black;
         }
 
         
 
         nav {
-            background-color: #171717;
+            background-color: #111111;
+            color: white;
+            padding: 15px 30px;
+        }
+
+        nav h2 {
+            margin: 0;
             color: red;
-            padding: 10px;
         }
 
         
 
         header {
-            background-color: grey ;
-            color: gold;
+            background-color: #990000;
+            color: white;
             text-align: center;
-            padding: 30px;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 35px;
         }
 
         
+
+        .cars-container {
+            padding: 20px;
+            overflow: auto;
+        }
+
+       
 
         .car-section {
-    background-color: black;
-    color: red;
-    margin: 30px;
-    padding: 25px;
-    overflow: auto;
-}
+            background-color: black;
+            color: red;
 
-  
-        .car-left {
-            width: 350px;
+            width: 46%;
             float: left;
-            margin-right: 25px;
-            margin-bottom: 15px;
+
+            margin: 1%;
+            padding: 20px;
+
+            box-sizing: border-box;
+            min-height: 490px;
+        }
+
+       
+        .car-image {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
         }
 
         
-        .car-right {
-            width: 350px;
-            float: right;
-            margin-left: 25px;
-            margin-bottom: 15px;
+        .car-section h2 {
+            text-align: center;
+            margin-bottom: 20px;
         }
 
-    
+       
+
+        .car-section p {
+            font-size: 16px;
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        
+
+        .car-section:hover {
+            background-color: #222222;
+        }
+
+      
 
         footer {
-            background-color: #171717;
+            background-color: #111111;
             color: white;
             text-align: center;
             padding: 20px;
+            clear: both;
         }
 
     </style>
@@ -72,71 +107,86 @@
 
 <body>
 
+   
+
     <nav>
         <h2>DODGE GARAGE</h2>
     </nav>
+
+
+   
 
     <header>
         <h1>WELCOME TO DODGE GARAGE</h1>
         <p>Discover the Power of American Muscle Cars</p>
     </header>
 
-    <section class="car-section">
 
-        <h2>Dodge Challenger</h2>
+   
 
-        <img
-        src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800"
-        class="car-left">
+    <section class="cars-container">
 
-        <p>
-            The Dodge Challenger is one of the most iconic
-            American muscle cars.
 
-            It is famous for its aggressive design,
-            powerful performance and incredible road presence.
+       
 
-            The Challenger combines classic muscle car
-            styling with modern technology.
+        <div class="car-section">
 
-            Its bold appearance and powerful performance
-            make it a favourite among car enthusiasts.
+            <h2>DODGE CHALLENGER</h2>
 
-            Whether driving through the city or cruising
-            on the highway, the Challenger delivers
-            an unforgettable driving experience.
-        </p>
+            <img
+            src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800"
+            class="car-image">
+
+            <p>
+                The Dodge Challenger is one of the most iconic
+                American muscle cars. It is famous for its
+                aggressive design, powerful performance and
+                incredible road presence.
+
+                The Challenger combines classic muscle car
+                styling with modern technology. Its bold
+                appearance makes it a favourite among car
+                enthusiasts.
+            </p>
+
+        </div>
+
+
+       
+
+        <div class="car-section">
+
+            <h2>DODGE CHARGER</h2>
+
+            <img
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800"
+            class="car-image">
+
+            <p>
+                The Dodge Charger is known for its sporty
+                design and powerful performance.
+
+                It combines comfort, technology and muscle
+                car styling. The Charger is designed for
+                people who love speed, power and an
+                aggressive appearance.
+
+                Its bold exterior makes it a popular
+                performance car.
+            </p>
+
+        </div>
+
 
     </section>
 
-    
-    <section class="car-section">
 
-        <h2>Dodge Charger</h2>
-
-        <img
-        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800"
-        class="car-right">
-
-        <p>
-            The Dodge Charger is known for its sporty
-            design and powerful performance.
-
-            It combines comfort, technology and
-            muscle car styling.
-
-            The Charger is designed for people who
-            love speed, power and an aggressive appearance.
-
-            Its bold exterior and impressive road
-            presence make it a popular performance car.
-        </p>
-
-    </section>
+   
 
     <footer>
         <p>© 2026 Dodge Garage | All Rights Reserved</p>
     </footer>
 
 </body>
+
 </html>
